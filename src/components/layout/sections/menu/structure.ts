@@ -57,11 +57,6 @@ const systemManagement: MenuItemData[] = [
     path: "/system/translations",
     icon: faLanguage,
     requiredScope: Permission.READ_ADMIN
-  },
-  {
-    itemKey: "group.system_management.item.failover",
-    path: "/system/failover",
-    requiredScope: Permission.READ_ADMIN
   }
 ];
 
