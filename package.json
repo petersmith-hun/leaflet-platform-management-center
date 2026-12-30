@@ -17,7 +17,7 @@
     "@headlessui/tailwindcss": "0.2.2",
     "@heroicons/react": "2.2.0",
     "@monaco-editor/react": "4.7.0",
-    "daisyui": "5.8.3",
+    "daisyui": "4.12.24",
     "next": "16.5.3",
     "axios": "1.23.0",
     "i18next": "27.2.17",

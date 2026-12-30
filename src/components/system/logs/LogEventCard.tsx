@@ -93,7 +93,7 @@ export const LogEventCard = ({ log, id }: LogEventCardProps): ReactNode => {
           </div>
         )}
       </div>
-      <p className="mt-1 text-neutral break-words">{log.content}</p>
+      <p className="mt-1 text-neutral-100 break-words">{log.content}</p>
       {log.exception && <ExceptionAccordion log={log} id={id} />}
     </div>
   )
