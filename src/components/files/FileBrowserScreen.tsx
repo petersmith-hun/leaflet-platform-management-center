@@ -25,7 +25,7 @@ interface FileBrowserProps extends ScreenParameters {
 const folderUpPath = "..";
 const rootPath = "/";
 
-const Folder = ({ folder }: { folder: FolderDataModel }): ReactNode => {
+const FolderPanel = ({ folder }: { folder: FolderDataModel }): ReactNode => {
 
   return (
     <DataRow additionalClasses="hover:text-gray-400">
@@ -39,14 +39,14 @@ const Folder = ({ folder }: { folder: FolderDataModel }): ReactNode => {
   )
 }
 
-const File = ({ file, environment }: { environment: APIEnvironment, file: FileDataModel }): ReactNode => {
+const FilePanel = ({ file, environment }: { environment: APIEnvironment, file: FileDataModel }): ReactNode => {
 
   return (
     <DataRow additionalClasses="hover:text-gray-400">
       <FullWidthDataCell title="">
         <Link href={`/files/view/${file.pathUUID}`} className="w-full inline-block">
           <img
-            src={`${environment.resourceServer}/${file.reference}`}
+            src={`${environment.resourceServer}${file.reference}`}
             className="inline-block mr-3 max-w-[100px] rounded border bg-white p-1 dark:border-neutral-700 dark:bg-neutral-800"
             alt={file.originalFilename} />
           <span>{file.originalFilename}</span>
@@ -62,13 +62,13 @@ const FileBrowserContent = ({ environment, vfs }: FileBrowserContentProps): Reac
     <WidePane>
       <CardWithTitle title={vfs.currentPath}>
         {vfs.currentPath !== vfs.parent &&
-          <Folder key="folder-parent" folder={{ folderName: folderUpPath, absolutePath: vfs.parent }} />
+          <FolderPanel key="folder-parent" folder={{ folderName: folderUpPath, absolutePath: vfs.parent }} />
         }
         {vfs.directories.map(folder =>
-          <Folder key={`folder-${folder.folderName}`} folder={folder} />
+          <FolderPanel key={`folder-${folder.folderName}`} folder={folder} />
         )}
         {vfs.files.map(file =>
-          <File environment={environment} key={`file-${file.pathUUID}`} file={file} />
+          <FilePanel environment={environment} key={`file-${file.pathUUID}`} file={file} />
         )}
       </CardWithTitle>
     </WidePane>

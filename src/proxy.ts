@@ -1,7 +1,7 @@
 /**
  * Unconditionally marks all endpoint protected.
  */
-export { default } from "next-auth/middleware"
+export { withAuth as proxy } from "next-auth/middleware"
 
 export const config = {
   matcher: [

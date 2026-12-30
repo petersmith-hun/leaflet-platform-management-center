@@ -20,8 +20,7 @@ const config: Config = {
   ],
 
   daisyui: {
-    prefix: "daisy-",
-    themeRoot: ":daisy"
+    prefix: "daisy-"
   }
 }
 export default config

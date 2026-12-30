@@ -1,4 +1,4 @@
-FROM node:22-bullseye-slim
+FROM node:26-bullseye-slim
 
 ARG APP_USER=node
 ARG APP_HOME=/opt/lpmc

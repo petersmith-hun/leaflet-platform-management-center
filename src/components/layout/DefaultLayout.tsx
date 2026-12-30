@@ -28,7 +28,7 @@ const DefaultLayout = ({ children }: { children: React.ReactNode }) => {
   }
 
   return (
-    <main className={`${roboto.className} dark min-h-screen`}>
+    <main className={`${roboto.className} min-h-screen`}>
       <LongRunningOperationIndicator />
       <Header userInfo={getUserInfo()} />
       <div className="flex flex-row grow">

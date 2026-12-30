@@ -124,8 +124,8 @@ export const ConfirmedOperationButton = ({ label, popconfirmDomain, operation, i
                 operation: t(`confirmation.label.operation.${operation}`),
                 item: t(`domain.${popconfirmDomain}`)
               })}
-              data-te-class-message-text="text-warning dark:text-white"
-              data-te-class-body="p-[1rem] bg-dark rounded-[0.5rem] opacity-0 dark:bg-neutral-700"
+              data-te-class-message-text="text-warning dark:text-warning"
+              data-te-class-body="p-[1rem] bg-white rounded-[0.5rem] opacity-0 shadow-[0_2px_15px_-3px_rgba(0,0,0,0.07),0_10px_20px_-2px_rgba(0,0,0,0.04)] dark:bg-neutral-700"
               className={`${awareness} text-left inline-block w-full rounded border-2 px-6 pb-[6px] pt-2 mb-3 text-xs font-medium uppercase leading-normal text-primary-100 transition duration-150 ease-in-out hover:border-primary-accent-100 hover:bg-neutral-500 hover:bg-opacity-10 focus:border-primary-accent-100 focus:outline-none focus:ring-0 active:border-primary-accent-200 dark:text-primary-100 dark:hover:bg-neutral-100 dark:hover:bg-opacity-10`}>
         <FontAwesomeIcon className="w-4 h-4 mr-2" icon={icon} /> {label}
       </button>

@@ -71,7 +71,7 @@ export const FileViewerScreen = ({ environment, file, pathInfo }: FileViewerProp
           <DataRow>
             <FullWidthDataCell>
               <img
-                src={`${environment.resourceServer}/${file.reference}`}
+                src={`${environment.resourceServer}${file.reference}`}
                 className="m-auto h-auto max-w-5xl shadow-lg dark:shadow-black/30"
                 alt={file.description} />
             </FullWidthDataCell>
